@@ -28,6 +28,14 @@ I design and ship **real products**.
 
 - **[KOVR](https://kovr.app)** - Workforce & shift marketplace for multi-location employers and flexible workers, with **KovrPay** for contractor payouts.
 
+- **[Sondr](https://favdevs.me/projects/sondr)** - An AI video editor for web, Windows and phones, built on the open-source OpenCut editor. On-device captions, moment search and background removal, plus motion design. In private beta.
+
+- **[Cuecard](https://cuecard.babalolafavour25.workers.dev)** - Describe the talk and an agent builds the slides while you watch. Edit by hand, present with your phone as the remote. Runs on Cloudflare Workers.
+
+- **[Less](https://less.photos)** - A storage cleaner for your iPhone photo library: swipe away duplicates, screenshots and blurry shots. Everything is analysed on the phone.
+
+- **[Parley](https://parley-web.babalolafavour25.workers.dev)** - An iPhone keyboard with on-device dictation and clipboard history, plus a lab for comparing open-source speech models.
+
 - **[SocialLoop](https://socialloop.app)** - Event networking with games instead of icebreakers.
 
 - **[Lo-cal](https://lo-cal.app)** - A hyperlocal network for creators and small businesses in Edmonton. I led engineering on the first version.
@@ -35,6 +43,14 @@ I design and ship **real products**.
 ### Open source
 
 - **[Pocket Monitor](https://github.com/fav-devs/Pocket-Monitor)** - Windows desktop field monitor for DJI Osmo Pocket cameras: live viewfinder, scopes, camera controls and virtual-camera output. A desktop-focused continuation of [OpenPocketCine](https://github.com/erik-sutton95/OpenPocketCine) by Erik Sutton. Rust, Slint.
+
+- **[WSM](https://github.com/fav-devs/WSM)** - Windows Subsystem for macOS: Mac apps as normal Windows windows, with the Mac running quietly in a VM. My fork of [WSM](https://github.com/mxhm11cr/WSM) by mxhm11cr, with deeper Windows integration. C++, .NET.
+
+- **[iPhone Link](https://github.com/fav-devs/iphone-link)** - Mirror and control an iPhone from Windows or a Mac, and let an AI agent use it. A redesigned fork of [iPhone Link](https://github.com/kelvindaniyar/iphone-link) by Kelvin Daniyar, with a native Mac app. Rust, SwiftUI.
+
+- **[macbuild](https://github.com/fav-devs/macbuild)** - Build Expo apps on your own Mac, with an EAS-style dashboard you can use from your phone. Also an MCP server for agents. On npm as `@fav-devs/macbuild`.
+
+- **[Lumen](https://github.com/fav-devs/Lumen)** - A cinema seat picker that flies the camera into your seat in 3D. Built with Exact. [Live](https://lumen.babalolafavour25.workers.dev)
 
 - **[Stencil](https://github.com/fav-devs/stencil)** - Local-first visual editor for social graphics, carousels and video scenes that people and AI agents can edit together. Extracted from the Sociona editor. [Try the demo](https://app.sociona.app/studio/free/new)
 
@@ -64,6 +80,8 @@ Case studies for all of these are on **[favdevs.me](https://favdevs.me/projects)
 - Shipping production-ready full-stack apps (Next.js, React Native, NestJS)
 - AI agents, MCP servers, automation pipelines, and SaaS tooling
 - Open-source desktop tools in Rust
+- Bridging Windows and Mac: virtual machines, device mirroring, local builds
+- On-device AI on phones and PCs
 - Scalable backend systems and cloud architecture
 - Building in public with real technical depth
 
