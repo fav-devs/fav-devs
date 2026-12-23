@@ -32,7 +32,7 @@ Press a key to read how it was made.
 | [Stencil](https://github.com/fav-devs/stencil) | A visual editor that people and AI agents can use on the same design. [Try it](https://app.sociona.app/studio/free/new). | Next.js, Fabric.js |
 | [Sortie](https://github.com/fav-devs/sortie) | Sorts raw video clips into folders with a swipe or a key. | Rust, Tauri, React |
 | [Home-Edge](https://github.com/fav-devs/Home-Edge) | An Android app that helps older people live on their own. | Kotlin, Jetpack Compose |
-| [Lumen](https://github.com/fav-devs/Lumen) | A cinema seat picker that flies the camera to your seat. [Try it](https://lumen.babalolafavour25.workers.dev). | Exact |
+| [Lumen](https://github.com/fav-devs/Lumen) | A cinema seat picker that flies the camera to your seat. [Try it](https://lumen.favdevs.workers.dev). | Exact |
 | [sociona-mcp-server](https://github.com/fav-devs/sociona-mcp-server) | Lets AI assistants publish and schedule posts with Sociona. | MCP |
 
 ## What my projects have in common
