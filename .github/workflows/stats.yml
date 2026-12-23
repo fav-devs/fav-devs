@@ -1,0 +1,30 @@
+name: Update the GitHub numbers
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install fonttools brotli
+      - run: python art/stats.py --fetch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add art/stats.json art/stats-*.svg art/trophies-*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the GitHub numbers'
+          git push

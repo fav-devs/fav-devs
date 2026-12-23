@@ -3,40 +3,19 @@
     pip install fonttools brotli
     python3 art/build.py <path to a checkout of fav-devs/favdevs>
 
-Text is drawn as outlines, because GitHub does not load fonts inside images.
+The GitHub numbers are drawn by stats.py.
 """
 import json, math, re, sys
 from pathlib import Path
 
-from fontTools.pens.svgPathPen import SVGPathPen
-from fontTools.pens.transformPen import TransformPen
-from fontTools.ttLib import TTFont
-from fontTools.varLib.instancer import instantiateVariableFont
+from draw import r, text
 
 SITE, OUT = Path(sys.argv[1]), Path(__file__).parent
 LAB = SITE / 'src/lab'
-r = lambda v: f'{v:.2f}'.rstrip('0').rstrip('.')
 
 COLOR = {a or b: (bg, ink) for a, b, bg, ink in re.findall(r"^  (?:'([\w-]+)'|(\w+)): \{ bg: '(#\w+)', ink: '(#\w+)' \}", (LAB / 'colors.ts').read_text(), re.M)}
 ICONS = json.loads((LAB / 'shared/icons.json').read_text())
 NAME = {'sociona': 'Sociona', 'clevaly': 'Clevaly', 'stencil': 'Stencil', 'glyph': 'Glyph', 'kovr-platform': 'KOVR', 'pocket-monitor': 'Pocket Monitor', 'social-loop': 'SocialLoop', 'sortie': 'Sortie', 'kovrpay': 'KovrPay', 'lo-cal': 'Lo-cal', 'favdevs': 'This portfolio', 'home-edge': 'Home-Edge', 'able2': 'AbleLED', 'portos': 'PortOS', 'proompter': 'Proompter', 'macbuild': 'macbuild', 'less': 'Less', 'parley': 'Parley', 'omni-lab': 'Omni Lab', 'sondr': 'Sondr', 'wsm': 'WSM', 'cuecard': 'Cuecard', 'iphone-link': 'iPhone Link'}
-
-FONTS = {}
-def text(s, x, y, size, weight=700, anchor='start'):
-    """A line of Gabarito as one path, and its width."""
-    if weight not in FONTS:
-        f = instantiateVariableFont(TTFont(LAB / 'fonts/gabarito.woff2'), {'wght': weight})
-        FONTS[weight] = (f, f.getGlyphSet(), f.getBestCmap())
-    f, glyphs, cmap = FONTS[weight]
-    k = size / f['head'].unitsPerEm
-    names = [cmap[ord(c)] for c in s]
-    width = sum(glyphs[n].width for n in names) * k
-    x -= {'start': 0, 'middle': width / 2, 'end': width}[anchor]
-    pen = SVGPathPen(glyphs, ntos=lambda v: r(v))
-    for n in names:
-        glyphs[n].draw(TransformPen(pen, (k, 0, 0, -k, x, y)))
-        x += glyphs[n].width * k
-    return pen.getCommands(), width
 
 
 # 1. The zoom: every world is a name, and the next one waits inside a letter of it ----------------

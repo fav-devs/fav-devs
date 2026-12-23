@@ -1,6 +1,6 @@
 <a href="https://www.favdevs.me"><img src="art/zoom.svg" width="100%" alt="Favour. A slow zoom through the letters into Sociona, Clevaly, Glyph, Sondr, KOVR and Parley, and back."></a>
 
-I’m Favour, a founder, student and full-stack developer in Edmonton, Canada. I build apps for the web, phones and desktops. I’m available for work.
+I’m Favour, a founder, student and full-stack developer in Edmonton, Canada. I build apps for the web, phones and desktops. I’m available for work: write to [favour@favdevs.me](mailto:favour@favdevs.me).
 
 ## Every key is something I built
 
@@ -40,5 +40,19 @@ Press a key to read how it was made.
 Each line runs from a tool to a project built with it.
 
 <a href="https://www.favdevs.me/stack"><picture><source media="(prefers-color-scheme: dark)" srcset="art/common-dark.svg"><img src="art/common-light.svg" width="100%" alt="Lines from each tool to the projects built with it. React and TypeScript are in the most projects."></picture></a>
+
+## Tools I use
+
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=WordPress&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=flat&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
+
+## My GitHub in numbers
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/stats-dark.svg"><img src="art/stats-light.svg" width="100%" alt="Contributions, streaks, busiest day, a bar for each week of the year, and the languages in my public projects"></picture>
+
+The languages are from my public projects only.
+
+## Trophies
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/trophies-dark.svg"><img src="art/trophies-light.svg" width="100%" alt="Trophies for contributions, longest streak, public projects, pull requests, stars and issues"></picture>
 
 A jack of all trades is a master of none, but oftentimes better than a master of one.
